@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HydroElite Marine & RV Service | Mobile Repair & Maintenance</title>
+  <meta name="description" content="HydroElite Marine & RV Service — professional mobile boat, houseboat, and RV repair & maintenance. Service menu & pricing, fast scheduling, and clear estimates." />
+  <meta name="theme-color" content="#0B1220" />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="HydroElite Marine & RV Service" />
+  <meta property="og:description" content="Professional mobile boat & RV repair. Service menu & transparent pricing." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#070B14;
+      --panel: rgba(255,255,255,.06);
+      --panel2: rgba(255,255,255,.085);
+      --border: rgba(255,255,255,.12);
+      --text:#EAF0FF;
+      --muted: rgba(234,240,255,.72);
+      --muted2: rgba(234,240,255,.55);
+
+      --brand:#2D7CFF;
+      --brand2:#22D3EE;
+      --ok:#26D07C;
+      --warn:#FFB020;
+
+      --shadow: 0 16px 50px rgba(0,0,0,.45);
+      --radius: 18px;
+
+      --max: 1120px;
+    }
+
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(900px 600px at 10% 10%, rgba(45,124,255,.22), transparent 60%),
+        radial-gradient(900px 600px at 85% 25%, rgba(34,211,238,.18), transparent 55%),
+        radial-gradient(900px 600px at 40% 95%, rgba(38,208,124,.12), transparent 55%),
+        var(--bg);
+      line-height:1.45;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .container{ width:min(var(--max), calc(100% - 40px)); margin:0 auto; }
+
+    /* Top bar */
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(16px);
+      background: rgba(7,11,20,.7);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .logo{
+      width:36px; height:36px; border-radius:12px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.55), transparent 60%),
+        linear-gradient(135deg, rgba(45,124,255,1), rgba(34,211,238,1));
+      box-shadow: 0 10px 26px rgba(45,124,255,.22);
+    }
+    .brand h1{
+      font-size:14px; line-height:1.15; margin:0;
+      letter-spacing:.2px;
+    }
+    .brand small{ display:block; color:var(--muted); font-weight:500; margin-top:2px; }
+
+    nav{
+      display:flex; align-items:center; gap:16px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    nav a{
+      color:var(--muted);
+      font-size:14px;
+      padding:8px 10px;
+      border-radius: 10px;
+      transition: background .18s ease, color .18s ease;
+    }
+    nav a:hover{
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      font-weight:650;
+      font-size:14px;
+      cursor:pointer;
+      transition: transform .12s ease, background .18s ease, border-color .18s ease;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .btn:hover{ background: rgba(255,255,255,.09); border-color: rgba(255,255,255,.18); transform: translateY(-1px); }
+    .btn:active{ transform: translateY(0); }
+
+    .btn-primary{
+      background: linear-gradient(135deg, rgba(45,124,255,1), rgba(34,211,238,1));
+      border-color: rgba(255,255,255,.0);
+      box-shadow: 0 18px 40px rgba(45,124,255,.22);
+    }
+    .btn-primary:hover{ filter: brightness(1.02); transform: translateY(-1px); }
+
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size:13px;
+    }
+    .dot{ width:9px; height:9px; border-radius:999px; background: var(--ok); box-shadow: 0 0 0 6px rgba(38,208,124,.12); }
+
+    /* Hero */
+    .hero{
+      padding: 48px 0 18px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.35fr .65fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    .hero-card{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.05);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero-main{
+      padding: 28px;
+      position:relative;
+    }
+    .hero-main::before{
+      content:"";
+      position:absolute; inset:-1px;
+      background:
+        radial-gradient(900px 380px at 15% 10%, rgba(45,124,255,.24), transparent 60%),
+        radial-gradient(800px 340px at 80% 10%, rgba(34,211,238,.18), transparent 60%),
+        radial-gradient(800px 340px at 50% 120%, rgba(38,208,124,.10), transparent 60%);
+      pointer-events:none;
+    }
+    .hero-main > *{ position:relative; }
+
+    .headline{
+      font-size: 40px;
+      line-height:1.05;
+      margin: 12px 0 12px;
+      letter-spacing:-.6px;
+    }
+    .subhead{
+      margin:0;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 62ch;
+    }
+
+    .hero-actions{
+      margin-top: 18px;
+      display:flex;
+      flex-wrap:wrap;
+      gap: 12px;
+      align-items:center;
+    }
+
+    .hero-bullets{
+      margin-top: 18px;
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 10px;
+    }
+    .kpi{
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 14px;
+      padding: 12px 12px;
+    }
+    .kpi b{ display:block; font-size: 14px; }
+    .kpi span{ display:block; color: var(--muted); font-size: 12.5px; margin-top:2px; }
+
+    .hero-side{
+      padding: 18px;
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+    }
+    .side-title{ margin: 0 0 6px; font-size: 14px; color: var(--muted); font-weight:700; letter-spacing:.3px; text-transform: uppercase; }
+    .card{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .card p{ margin:0; color:var(--muted); font-size: 14px; }
+    .card strong{ color: var(--text); }
+
+    /* Sections */
+    section{ padding: 34px 0; }
+    .section-head{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:14px;
+      margin-bottom: 14px;
+    }
+    h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing:-.2px;
+    }
+    .section-note{
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 70ch;
+    }
+
+    /* Menu + filters */
+    .menu-wrap{
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap: 18px;
+      align-items:start;
+    }
+    .filters{
+      position: sticky;
+      top: 78px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.05);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.28);
+    }
+    .filters label{
+      display:block;
+      font-size: 13px;
+      color: var(--muted);
+      margin: 10px 0 6px;
+    }
+    .filters input, .filters select{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline: none;
+    }
+    .filters input:focus, .filters select:focus{
+      border-color: rgba(45,124,255,.55);
+      box-shadow: 0 0 0 6px rgba(45,124,255,.14);
+    }
+    .filters .row{
+      display:flex; gap:10px; align-items:center; margin-top:10px;
+    }
+    .chip-row{
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;
+    }
+    .chip{
+      padding: 9px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color: var(--muted);
+      font-size: 13px;
+      cursor:pointer;
+      transition: background .18s ease, border-color .18s ease, transform .12s ease, color .18s ease;
+      user-select:none;
+    }
+    .chip:hover{ transform: translateY(-1px); color: var(--text); border-color: rgba(255,255,255,.20); background: rgba(255,255,255,.08); }
+    .chip.active{
+      color: var(--text);
+      border-color: rgba(45,124,255,.55);
+      background: rgba(45,124,255,.16);
+      box-shadow: 0 0 0 6px rgba(45,124,255,.10);
+    }
+
+    .menu{
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      overflow:hidden;
+      box-shadow: 0 14px 40px rgba(0,0,0,.28);
+    }
+    .menu-head{
+      padding: 14px 16px;
+      border-bottom: 1px solid rgba(255,255,255,.10);
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+      background: rgba(255,255,255,.03);
+    }
+    .menu-head .count{ color: var(--muted); font-size: 14px; }
+    .menu-list{ padding: 10px; }
+    .item{
+      display:grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      padding: 14px 14px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+      margin-bottom: 10px;
+    }
+    .item:last-child{ margin-bottom:0; }
+    .item h3{
+      margin:0;
+      font-size: 15.5px;
+      letter-spacing:-.1px;
+    }
+    .item .meta{
+      margin-top: 4px;
+      display:flex; flex-wrap:wrap; gap: 8px;
+      color: var(--muted);
+      font-size: 13px;
+      align-items:center;
+    }
+    .tag{
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 12px;
+      white-space:nowrap;
+    }
+    .price{
+      text-align:right;
+      min-width: 180px;
+    }
+    .price b{
+      display:block;
+      font-size: 16px;
+      letter-spacing:-.2px;
+    }
+    .price span{
+      display:block;
+      color: var(--muted2);
+      font-size: 12.5px;
+      margin-top: 2px;
+    }
+    .item .desc{
+      grid-column: 1 / -1;
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255,255,255,.12);
+    }
+    .item .actions{
+      grid-column: 1 / -1;
+      display:flex; flex-wrap:wrap; gap:10px; margin-top: 10px;
+      align-items:center;
+    }
+    .mini{
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 12px;
+    }
+
+    /* Highlight cards */
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 14px;
+    }
+    .feature{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .feature h3{ margin: 8px 0 6px; font-size: 15px; }
+    .feature p{ margin: 0; color: var(--muted); font-size: 14px; }
+    .icon{
+      width: 40px; height: 40px; border-radius: 14px;
+      display:grid; place-items:center;
+      background: rgba(45,124,255,.16);
+      border: 1px solid rgba(45,124,255,.28);
+    }
+
+    /* Contact */
+    .contact{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .contact-card{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .contact-card h3{ margin: 0 0 8px; font-size: 15px; }
+    .contact-card p{ margin: 0; color: var(--muted); }
+    .contact-card .stack{ margin-top: 12px; display:grid; gap: 10px; }
+
+    .field label{
+      display:block; font-size: 13px; color: var(--muted); margin: 0 0 6px;
+    }
+    .field input, .field textarea{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline:none;
+      resize: vertical;
+      min-height: 44px;
+    }
+    .field textarea{ min-height: 110px; }
+    .helper{ margin-top: 10px; color: var(--muted2); font-size: 12.5px; }
+
+    footer{
+      padding: 26px 0 40px;
+      border-top: 1px solid rgba(255,255,255,.10);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footgrid{
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .menu-wrap{ grid-template-columns: 1fr; }
+      .filters{ position: static; }
+      .grid3{ grid-template-columns: 1fr; }
+      .contact{ grid-template-columns: 1fr; }
+      .headline{ font-size: 34px; }
+      nav{ display:none; } /* keep it simple on small screens */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>HydroElite Marine & RV Service</h1>
+          <small>Mobile repair • maintenance • diagnostics</small>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <a href="#services">Service Menu</a>
+        <a href="#how">How It Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a class="btn" href="#services" title="View pricing">View Pricing</a>
+        <a class="btn btn-primary" id="callBtn" href="tel:+15305555555" title="Call now">Call Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div id="top" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-card hero-main">
+          <div class="pill"><span class="dot" aria-hidden="true"></span><span>Now Scheduling • Same-week slots when available</span></div>
+          <h2 class="headline">Professional mobile service for boats, houseboats, and RVs — with clear pricing.</h2>
+          <p class="subhead">
+            HydroElite delivers reliable, straightforward repairs and maintenance at your marina, driveway, storage yard, or campsite.
+            Upfront minimums, documented diagnostics, and clean workmanship.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#services">See Full Menu & Prices</a>
+            <a class="btn" id="textBtn" href="sms:+15305555555?&body=Hi%20HydroElite%2C%20I%27d%20like%20to%20schedule%20service.%20My%20boat%2FRV%20issue%3A%20">Text to Schedule</a>
+            <a class="btn" href="#contact">Request Estimate</a>
+          </div>
+
+          <div class="hero-bullets" aria-label="Key benefits">
+            <div class="kpi">
+              <b>Transparent Minimums</b>
+              <span>No guessing — see the menu below</span>
+            </div>
+            <div class="kpi">
+              <b>Mobile + On-Site</b>
+              <span>Service where you keep it</span>
+            </div>
+            <div class="kpi">
+              <b>Professional Reports</b>
+              <span>Photos + notes on request</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card hero-side">
+          <div class="card">
+            <div class="side-title">Service Area</div>
+            <p><strong>Update this line:</strong> Redding • Shasta Lake • Trinity • Whiskeytown • Surrounding areas</p>
+            <p style="margin-top:10px;"><strong>Travel:</strong> see menu for trip/launch fees.</p>
+          </div>
+          <div class="card">
+            <div class="side-title">Business Hours</div>
+            <p><strong>Mon–Sat:</strong> 8:00 AM – 6:00 PM</p>
+            <p><strong>After-hours:</strong> available for emergency calls (rates apply).</p>
+          </div>
+          <div class="card">
+            <div class="side-title">Quick Contact</div>
+            <p><strong>Phone:</strong> <a href="tel:+15305555555">+1 (530) 555-5555</a></p>
+            <p><strong>Email:</strong> <a href="mailto:service@yourdomain.com">service@yourdomain.com</a></p>
+            <p style="margin-top:10px; color: var(--muted2); font-size: 12.5px;">Replace phone/email with yours in the code.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Service Menu & Pricing</h2>
+          <div class="section-note">
+            Prices below are typical for mobile service and diagnostics. Parts, specialty materials, and major repairs are quoted after inspection.
+            Minimums apply. Taxes/fees may apply where required.
+          </div>
+        </div>
+        <a class="btn" href="#contact">Get a Quote</a>
+      </div>
+
+      <div class="menu-wrap">
+        <!-- Filters -->
+        <aside class="filters" aria-label="Service filters">
+          <div class="side-title">Find Services</div>
+
+          <label for="search">Search</label>
+          <input id="search" type="text" placeholder="e.g., generator, winterize, electrical" autocomplete="off" />
+
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="all">All Categories</option>
+            <option value="minimums">Minimums & Trip</option>
+            <option value="marine">Marine</option>
+            <option value="rv">RV</option>
+            <option value="electrical">Electrical</option>
+            <option value="fuel">Fuel / Engine</option>
+            <option value="plumbing">Plumbing</option>
+            <option value="generator">Generator</option>
+            <option value="seasonal">Seasonal / Winterize</option>
+            <option value="detail">Cleaning / Detailing</option>
+          </select>
+
+          <label>Quick Filters</label>
+          <div class="chip-row" role="list">
+            <div class="chip active" data-chip="all" role="listitem" tabindex="0">All</div>
+            <div class="chip" data-chip="popular" role="listitem" tabindex="0">Popular</div>
+            <div class="chip" data-chip="sameDay" role="listitem" tabindex="0">Same-Day Eligible</div>
+            <div class="chip" data-chip="diagnostics" role="listitem" tabindex="0">Diagnostics</div>
+            <div class="chip" data-chip="preventive" role="listitem" tabindex="0">Preventive</div>
+          </div>
+
+          <div class="row">
+            <button class="btn mini" id="resetBtn" type="button">Reset</button>
+            <button class="btn mini btn-primary" id="copyMenuBtn" type="button" title="Copy menu link">Copy Menu Link</button>
+          </div>
+
+          <p class="helper">
+            Tip: change the pricing in the <code>services</code> list inside this file. Everything updates automatically.
+          </p>
+        </aside>
+
+        <!-- Menu list -->
+        <div class="menu">
+          <div class="menu-head">
+            <div class="count"><span id="count">0</span> services shown</div>
+            <div class="pill" title="Transparent pricing"><span class="dot" aria-hidden="true"></span><span>Clear minimums • documented work</span></div>
+          </div>
+          <div class="menu-list" id="menuList" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>How It Works</h2>
+          <div class="section-note">Simple process: schedule, diagnose, fix (or quote), then document the work.</div>
+        </div>
+      </div>
+
+      <div class="grid3">
+        <div class="feature">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>Schedule</h3>
+          <p>Call or text with your location, make/model, and the issue. We’ll confirm a time window and the trip/diagnostic minimum.</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>Diagnose</h3>
+          <p>We verify symptoms, check common failure points, and provide clear next steps. If it needs parts, you’ll get a quote.</p>
+        </div>
+        <div class="feature">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>Repair & Document</h3>
+          <p>Work is completed professionally, then you receive notes (and photos on request). No surprises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Contact & Estimate Request</h2>
+          <div class="section-note">Replace the phone/email below with yours. The form uses your email client by default (no website backend needed).</div>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="contact-card">
+          <h3>Direct</h3>
+          <p><strong>Call:</strong> <a href="tel:+15305555555">+1 (530) 555-5555</a></p>
+          <p><strong>Text:</strong> <a id="textLink" href="sms:+15305555555?&body=Hi%20HydroElite%2C%20I%27d%20like%20to%20schedule%20service.%20">SMS Scheduling</a></p>
+          <p><strong>Email:</strong> <a href="mailto:service@yourdomain.com">service@yourdomain.com</a></p>
+          <p style="margin-top:10px;"><strong>Service Area:</strong> Update to your counties/lakes/regions.</p>
+          <p style="margin-top:10px; color: var(--muted2); font-size: 12.5px;">
+            Pro tip: create a dedicated business email like <strong>service@yourdomain.com</strong>.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h3>Estimate Request (No backend needed)</h3>
+          <form id="estimateForm">
+            <div class="stack">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" placeholder="(530) 555-5555" required />
+              </div>
+              <div class="field">
+                <label for="type">Boat/RV Details</label>
+                <input id="type" name="type" placeholder="e.g., 2006 Malibu / 2019 Keystone RV / Houseboat generator" />
+              </div>
+              <div class="field">
+                <label for="message">What’s going on?</label>
+                <textarea id="message" name="message" placeholder="Symptoms, when it started, any error codes, location (marina/campground), and best times."></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Send Request</button>
+              <div class="helper">
+                This opens your email app with the info prefilled (works great for simple sites).
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div style="margin-top:14px; border:1px solid rgba(255,255,255,.10); background:rgba(255,255,255,.04); border-radius: var(--radius); padding: 14px;">
+        <div class="side-title">Important Notes</div>
+        <div style="color: var(--muted); font-size: 14px;">
+          <ul style="margin: 10px 0 0; padding-left: 18px;">
+            <li><strong>Parts & major repairs:</strong> quoted after inspection/diagnostics.</li>
+            <li><strong>Travel/launch fees:</strong> vary by distance and access (see menu).</li>
+            <li><strong>Safety:</strong> we may decline unsafe conditions or inaccessible equipment.</li>
+            <li><strong>Licensing/insurance:</strong> update this section to reflect your actual status.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footgrid">
+        <div>© <span id="year"></span> HydroElite Marine & RV Service. All rights reserved.</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn mini" href="#services">Menu</a>
+          <a class="btn mini" href="#contact">Contact</a>
+          <a class="btn mini" href="#top">Back to Top</a>
+        </div>
+      </div>
+      <div style="margin-top:12px; color: var(--muted2); font-size: 12.5px;">
+        Disclaimer: Pricing is a guideline and may vary by access, condition, prior modifications, and required parts/materials.
+        Emergency/after-hours rates apply when requested/approved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ====== EDIT THESE THREE THINGS FIRST ======
+    const BUSINESS_PHONE_E164 = "+15305555555"; // <-- change to your number
+    const BUSINESS_EMAIL = "service@yourdomain.com"; // <-- change to your email
+    const BUSINESS_NAME = "HydroElite Marine & RV Service";
+    // =========================================
+
+    // Services data: edit names/prices/descriptions here.
+    const services = [
+      // Minimums & travel
+      {
+        id: "svc-min-1",
+        title: "Service Call Minimum (On-Site Arrival + Basic Assessment)",
+        category: "minimums",
+        tags: ["popular", "diagnostics"],
+        price: "$175",
+        note: "Covers first 45 minutes on site",
+        desc: "Includes arrival, basic assessment, and initial troubleshooting. If the issue is resolved within the first 45 minutes, you pay only the minimum plus any materials."
+      },
+      {
+        id: "svc-min-2",
+        title: "Hourly Labor (after minimum)",
+        category: "minimums",
+        tags: ["popular"],
+        price: "$145/hr",
+        note: "Billed in 15-minute increments",
+        desc: "Hands-on labor rate after the initial service call minimum. Diagnostic time, repairs, adjustments, and testing are billed at this rate."
+      },
+      {
+        id: "svc-trip-1",
+        title: "Trip Fee (Local Zone)",
+        category: "minimums",
+        tags: ["popular"],
+        price: "$0–$35",
+        note: "Varies by distance",
+        desc: "Local trip fee depends on your exact location. Many close-in calls are $0 with a scheduled service window."
+      },
+      {
+        id: "svc-trip-2",
+        title: "Trip Fee (Extended Zone)",
+        category: "minimums",
+        tags: [],
+        price: "$50–$150",
+        note: "Distance + access dependent",
+        desc: "For farther marinas, remote lake arms, or off-grid campgrounds. Exact travel fee confirmed at scheduling."
+      },
+      {
+        id: "svc-emerg",
+        title: "After-Hours / Emergency Service",
+        category: "minimums",
+        tags: ["sameDay"],
+        price: "$250 minimum",
+        note: "Plus hourly labor",
+        desc: "For urgent situations outside normal business hours (no-start, flooding risk, critical power loss). Availability varies."
+      },
+
+      // Marine
+      {
+        id: "svc-m-1",
+        title: "Marine No-Start Diagnosis",
+        category: "marine",
+        tags: ["popular", "diagnostics", "sameDay"],
+        price: "$175 minimum",
+        note: "Most common call",
+        desc: "Battery/charging checks, starter/solenoid verification, safety interlocks, ignition basics, fuel delivery verification (as accessible)."
+      },
+      {
+        id: "svc-m-2",
+        title: "Marine Battery / Electrical Check (12V)",
+        category: "electrical",
+        tags: ["preventive", "diagnostics"],
+        price: "$175 minimum",
+        note: "Includes basic load testing",
+        desc: "We test batteries, inspect connections, verify charging voltage, and identify common voltage-drop issues."
+      },
+      {
+        id: "svc-m-3",
+        title: "Bilge Pump / Float Switch Service",
+        category: "marine",
+        tags: ["popular", "preventive"],
+        price: "$175 minimum",
+        note: "Plus parts if needed",
+        desc: "Inspect, test, clean, and replace bilge pump or switch if required. Flood-prevention priority."
+      },
+      {
+        id: "svc-m-4",
+        title: "Boat Cooling / Overheat Diagnosis",
+        category: "marine",
+        tags: ["diagnostics"],
+        price: "$175 minimum",
+        note: "Impeller/flow checks as applicable",
+        desc: "Basic cooling system checks, intake inspection (as accessible), hose/flow verification, and overheat root cause triage."
+      },
+      {
+        id: "svc-m-5",
+        title: "Steering / Control Cable Inspection",
+        category: "marine",
+        tags: ["preventive"],
+        price: "$175 minimum",
+        note: "Safety inspection",
+        desc: "Check helm response, cable drag, control function, and potential binding points. Recommendations provided."
+      },
+
+      // RV
+      {
+        id: "svc-rv-1",
+        title: "RV Electrical Diagnosis (12V / 120V Basics)",
+        category: "rv",
+        tags: ["popular", "diagnostics", "sameDay"],
+        price: "$175 minimum",
+        note: "Converter/shore power checks",
+        desc: "We identify common RV power issues: battery/charging, converter output, breakers/GFCI, shore-power input (basic)."
+      },
+      {
+        id: "svc-rv-2",
+        title: "RV Water Pump / Leak Triage",
+        category: "plumbing",
+        tags: ["popular", "diagnostics"],
+        price: "$175 minimum",
+        note: "Leak source identification",
+        desc: "Basic leak tracing, pump function test, fitting inspection, and stabilization steps. Repairs/parts quoted if needed."
+      },
+      {
+        id: "svc-rv-3",
+        title: "RV Slide-Out Basic Troubleshooting",
+        category: "rv",
+        tags: ["diagnostics"],
+        price: "$175 minimum",
+        note: "Mechanical/electrical basics",
+        desc: "We check power supply, switches, fuses, basic alignment and obstruction, and provide repair recommendations."
+      },
+
+      // Generator
+      {
+        id: "svc-g-1",
+        title: "Houseboat / RV Generator No-Start Diagnosis",
+        category: "generator",
+        tags: ["popular", "diagnostics"],
+        price: "$225 minimum",
+        note: "Gen-set systems vary",
+        desc: "Starter/ignition basics, battery/charging verification, fuel supply checks (as accessible), and common safety interlocks."
+      },
+      {
+        id: "svc-g-2",
+        title: "Generator Service (Oil + Filter, Inspection)",
+        category: "generator",
+        tags: ["preventive"],
+        price: "$195 + parts",
+        note: "Oil/filter extra",
+        desc: "Basic service labor + inspection. Parts and fluids billed separately unless you supply them."
+      },
+
+      // Fuel / engine
+      {
+        id: "svc-f-1",
+        title: "Fuel System Triage (Contamination / Filters)",
+        category: "fuel",
+        tags: ["diagnostics"],
+        price: "$175 minimum",
+        note: "Basic checks + recommendations",
+        desc: "Inspect fuel filters (where accessible), check for obvious contamination symptoms, and recommend next steps."
+      },
+
+      // Seasonal
+      {
+        id: "svc-s-1",
+        title: "Boat Winterization (Basic)",
+        category: "seasonal",
+        tags: ["popular", "preventive"],
+        price: "From $299",
+        note: "Size/engine dependent",
+        desc: "Basic winterization checklist based on engine type and systems. Final quote after quick intake on your setup."
+      },
+      {
+        id: "svc-s-2",
+        title: "RV Winterization (Basic)",
+        category: "seasonal",
+        tags: ["preventive"],
+        price: "From $249",
+        note: "System complexity dependent",
+        desc: "Drain/blowout guidance, antifreeze routing, and system checks. Materials billed separately if required."
+      },
+
+      // Detailing / cleaning
+      {
+        id: "svc-d-1",
+        title: "Interior Quick Clean (Cabin / RV)",
+        category: "detail",
+        tags: ["sameDay"],
+        price: "From $150",
+        note: "Light clean, no deep extraction",
+        desc: "Quick reset clean for cabins/RVs: surfaces, sweep/vac, trash-out. Deep clean quoted separately."
+      }
+    ];
+
+    // --- helpers
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    function formatSmsLink(phone, body){
+      const msg = encodeURIComponent(body || "");
+      // iOS/Android handle sms: slightly differently; this works well for most.
+      return `sms:${phone}?&body=${msg}`;
+    }
+
+    function updateContactLinks(){
+      // Call button
+      $("#callBtn").setAttribute("href", `tel:${BUSINESS_PHONE_E164}`);
+
+      // Text buttons/links
+      const smsBody = `Hi ${BUSINESS_NAME}, I'd like to schedule service. My location is: _____. My boat/RV is: _____. The issue is: _____.`;
+      $("#textBtn").setAttribute("href", formatSmsLink(BUSINESS_PHONE_E164, smsBody));
+      $("#textLink").setAttribute("href", formatSmsLink(BUSINESS_PHONE_E164, smsBody));
+    }
+
+    // Menu rendering
+    function renderMenu(list){
+      const wrap = $("#menuList");
+      wrap.innerHTML = "";
+
+      list.forEach(svc => {
+        const el = document.createElement("div");
+        el.className = "item";
+        el.setAttribute("data-id", svc.id);
+
+        const tags = (svc.tags || []).map(t => `<span class="tag">${escapeHtml(tagLabel(t))}</span>`).join("");
+
+        el.innerHTML = `
+          <div>
+            <h3>${escapeHtml(svc.title)}</h3>
+            <div class="meta">
+              <span class="tag">${escapeHtml(categoryLabel(svc.category))}</span>
+              ${tags}
+            </div>
+          </div>
+          <div class="price">
+            <b>${escapeHtml(svc.price)}</b>
+            <span>${escapeHtml(svc.note || "")}</span>
+          </div>
+          <div class="desc">${escapeHtml(svc.desc || "")}</div>
+          <div class="actions">
+            <a class="btn mini btn-primary" href="${buildSmsForService(svc)}">Text to Book This</a>
+            <a class="btn mini" href="#contact" onclick="prefillForm('${escapeAttr(svc.title)}')">Request Quote</a>
+          </div>
+        `;
+        wrap.appendChild(el);
+      });
+
+      $("#count").textContent = list.length.toString();
+    }
+
+    function categoryLabel(cat){
+      const map = {
+        minimums: "Minimums & Trip",
+        marine: "Marine",
+        rv: "RV",
+        electrical: "Electrical",
+        fuel: "Fuel / Engine",
+        plumbing: "Plumbing",
+        generator: "Generator",
+        seasonal: "Seasonal",
+        detail: "Cleaning / Detailing"
+      };
+      return map[cat] || "Service";
+    }
+
+    function tagLabel(tag){
+      const map = {
+        popular: "Popular",
+        sameDay: "Same-Day Eligible",
+        diagnostics: "Diagnostics",
+        preventive: "Preventive"
+      };
+      return map[tag] || tag;
+    }
+
+    function buildSmsForService(svc){
+      const body =
+        `Hi ${BUSINESS_NAME}, I'd like to schedule: ${svc.title}. ` +
+        `My location is: _____. My boat/RV is: _____. Any details: _____.`;
+      return formatSmsLink(BUSINESS_PHONE_E164, body);
+    }
+
+    function escapeHtml(str){
+      return String(str ?? "")
+        .replaceAll("&","&amp;")
+        .replaceAll("<","&lt;")
+        .replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;")
+        .replaceAll("'","&#039;");
+    }
+    function escapeAttr(str){
+      return escapeHtml(str).replaceAll("\n"," ").trim();
+    }
+
+    // Filters state
+    let activeChip = "all";
+
+    function applyFilters(){
+      const q = ($("#search").value || "").trim().toLowerCase();
+      const cat = $("#category").value;
+
+      const filtered = services.filter(svc => {
+        const inCat = (cat === "all") ? true : svc.category === cat;
+
+        const inChip = (activeChip === "all")
+          ? true
+          : (svc.tags || []).includes(activeChip);
+
+        const hay = `${svc.title} ${svc.desc} ${svc.price} ${svc.note} ${svc.category} ${(svc.tags||[]).join(" ")}`.toLowerCase();
+        const inSearch = q ? hay.includes(q) : true;
+
+        return inCat && inChip && inSearch;
+      });
+
+      renderMenu(filtered);
+    }
+
+    function setChip(chip){
+      activeChip = chip;
+      $$(".chip").forEach(c => c.classList.toggle("active", c.dataset.chip === chip));
+      applyFilters();
+    }
+
+    function resetFilters(){
+      $("#search").value = "";
+      $("#category").value = "all";
+      setChip("all");
+    }
+
+    // Prefill email form message
+    window.prefillForm = function(serviceTitle){
+      const msg = $("#message");
+      const existing = msg.value.trim();
+      const prefix = `Interested in: ${serviceTitle}\nLocation: \nBoat/RV details: \nIssue description: \n`;
+      if(!existing){
+        msg.value = prefix;
+      } else if(!existing.toLowerCase().includes("interested in:")){
+        msg.value = prefix + "\n" + existing;
+      }
+      msg.focus();
+    };
+
+    // Email form submission (mailto)
+    function setupForm(){
+      const form = $("#estimateForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = $("#name").value.trim();
+        const phone = $("#phone").value.trim();
+        const type = $("#type").value.trim();
+        const message = $("#message").value.trim();
+
+        const subject = encodeURIComponent(`${BUSINESS_NAME} — Estimate Request (${name || "New"})`);
+        const body = encodeURIComponent(
+          `Name: ${name}\nPhone: ${phone}\nBoat/RV: ${type}\n\nDetails:\n${message}\n\n— Sent from website`
+        );
+
+        window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+      });
+    }
+
+    // Copy menu link
+    function setupCopyLink(){
+      $("#copyMenuBtn").addEventListener("click", async () => {
+        try{
+          const url = `${window.location.origin}${window.location.pathname}#services`;
+          await navigator.clipboard.writeText(url);
+          $("#copyMenuBtn").textContent = "Copied!";
+          setTimeout(() => $("#copyMenuBtn").textContent = "Copy Menu Link", 1200);
+        }catch(err){
+          alert("Copy failed. You can manually copy your page URL from the address bar.");
+        }
+      });
+    }
+
+    // Initialize
+    function init(){
+      updateContactLinks();
+      $("#year").textContent = new Date().getFullYear().toString();
+
+      renderMenu(services);
+
+      $("#search").addEventListener("input", applyFilters);
+      $("#category").addEventListener("change", applyFilters);
+      $("#resetBtn").addEventListener("click", resetFilters);
+
+      $$(".chip").forEach(chip => {
+        chip.addEventListener("click", () => setChip(chip.dataset.chip));
+        chip.addEventListener("keydown", (e) => {
+          if(e.key === "Enter" || e.key === " "){
+            e.preventDefault();
+            setChip(chip.dataset.chip);
+          }
+        });
+      });
+
+      setupForm();
+      setupCopyLink();
+    }
+
+    init();
+  </script>
+</body>
+</html>
